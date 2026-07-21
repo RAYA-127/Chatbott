@@ -1,1 +1,1 @@
-rayachatbot personal ai
+rayachatbot personal ai (only i command this )
